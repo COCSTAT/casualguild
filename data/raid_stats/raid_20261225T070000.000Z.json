@@ -63,7 +63,7 @@
                     "name": "Capital Peak",
                     "districtHallLevel": 5,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 4,
                     "totalLooted": 6945,
                     "attacks": [
@@ -106,7 +106,7 @@
                     "name": "Barbarian Camp",
                     "districtHallLevel": 2,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 3,
                     "totalLooted": 4406,
                     "attacks": [
@@ -141,7 +141,7 @@
                     "name": "Wizard Valley",
                     "districtHallLevel": 2,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 4,
                     "totalLooted": 4901,
                     "attacks": [
@@ -184,7 +184,7 @@
                     "name": "Balloon Lagoon",
                     "districtHallLevel": 1,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 3,
                     "totalLooted": 4335,
                     "attacks": [
@@ -219,7 +219,7 @@
                     "name": "Builder's Workshop",
                     "districtHallLevel": 1,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 3,
                     "totalLooted": 4289,
                     "attacks": [
@@ -289,7 +289,7 @@
                     "name": "Wizard Valley",
                     "districtHallLevel": 2,
                     "destructionPercent": 75,
-                    "stars": 0,
+                    "stars": 1,
                     "attackCount": 3,
                     "totalLooted": 3450,
                     "attacks": [
@@ -324,7 +324,7 @@
                     "name": "Balloon Lagoon",
                     "districtHallLevel": 2,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 2,
                     "totalLooted": 4499,
                     "attacks": [
@@ -351,7 +351,7 @@
                     "name": "Builder's Workshop",
                     "districtHallLevel": 1,
                     "destructionPercent": 100,
-                    "stars": 0,
+                    "stars": 3,
                     "attackCount": 2,
                     "totalLooted": 3047,
                     "attacks": [
