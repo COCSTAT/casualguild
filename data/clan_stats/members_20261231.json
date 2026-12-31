@@ -16,7 +16,7 @@
     },
     "clanLevel": 2,
     "clanPoints": 900,
-    "clanBuilderBasePoints": 7364,
+    "clanBuilderBasePoints": 7366,
     "clanCapitalPoints": 118,
     "capitalLeague": {
         "id": 85000000,
@@ -71,7 +71,7 @@
             "name": "Dori",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 48,
+            "expLevel": 49,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -92,8 +92,8 @@
             "builderBaseTrophies": 40,
             "clanRank": 2,
             "previousClanRank": 2,
-            "donations": 20,
-            "donationsReceived": 31,
+            "donations": 50,
+            "donationsReceived": 92,
             "builderBaseLeague": {
                 "id": 44000000,
                 "name": "Wood League V"
@@ -104,7 +104,7 @@
             "name": "Duta",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 48,
+            "expLevel": 49,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -125,8 +125,8 @@
             "builderBaseTrophies": 191,
             "clanRank": 3,
             "previousClanRank": 3,
-            "donations": 0,
-            "donationsReceived": 31,
+            "donations": 31,
+            "donationsReceived": 62,
             "builderBaseLeague": {
                 "id": 44000001,
                 "name": "Wood League IV"
@@ -159,7 +159,7 @@
             "clanRank": 4,
             "previousClanRank": 4,
             "donations": 30,
-            "donationsReceived": 135,
+            "donationsReceived": 202,
             "builderBaseLeague": {
                 "id": 44000006,
                 "name": "Clay League IV"
@@ -170,7 +170,7 @@
             "name": "Doni",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 47,
+            "expLevel": 48,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -192,7 +192,7 @@
             "clanRank": 5,
             "previousClanRank": 5,
             "donations": 0,
-            "donationsReceived": 31,
+            "donationsReceived": 62,
             "builderBaseLeague": {
                 "id": 44000000,
                 "name": "Wood League V"
@@ -203,7 +203,7 @@
             "name": "Dafa",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 48,
+            "expLevel": 49,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -225,7 +225,7 @@
             "clanRank": 6,
             "previousClanRank": 6,
             "donations": 35,
-            "donationsReceived": 31,
+            "donationsReceived": 62,
             "builderBaseLeague": {
                 "id": 44000000,
                 "name": "Wood League V"
@@ -257,8 +257,8 @@
             "builderBaseTrophies": 1753,
             "clanRank": 7,
             "previousClanRank": 7,
-            "donations": 40,
-            "donationsReceived": 184,
+            "donations": 41,
+            "donationsReceived": 256,
             "builderBaseLeague": {
                 "id": 44000017,
                 "name": "Copper League III"
@@ -323,7 +323,7 @@
             "builderBaseTrophies": 1875,
             "clanRank": 9,
             "previousClanRank": 9,
-            "donations": 71,
+            "donations": 142,
             "donationsReceived": 40,
             "builderBaseLeague": {
                 "id": 44000018,
@@ -390,7 +390,7 @@
             "clanRank": 11,
             "previousClanRank": 11,
             "donations": 30,
-            "donationsReceived": 101,
+            "donationsReceived": 162,
             "builderBaseLeague": {
                 "id": 44000001,
                 "name": "Wood League IV"
@@ -456,7 +456,7 @@
             "clanRank": 13,
             "previousClanRank": 13,
             "donations": 40,
-            "donationsReceived": 31,
+            "donationsReceived": 62,
             "builderBaseLeague": {
                 "id": 44000000,
                 "name": "Wood League V"
@@ -520,7 +520,7 @@
             "name": "Deni",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 47,
+            "expLevel": 48,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -541,7 +541,7 @@
             "builderBaseTrophies": 171,
             "clanRank": 15,
             "previousClanRank": 15,
-            "donations": 30,
+            "donations": 61,
             "donationsReceived": 31,
             "builderBaseLeague": {
                 "id": 44000001,
@@ -586,7 +586,7 @@
             "name": "Dina",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 50,
+            "expLevel": 51,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -607,7 +607,7 @@
             "builderBaseTrophies": 40,
             "clanRank": 17,
             "previousClanRank": 17,
-            "donations": 279,
+            "donations": 495,
             "donationsReceived": 70,
             "builderBaseLeague": {
                 "id": 44000000,
@@ -640,8 +640,8 @@
             "builderBaseTrophies": 157,
             "clanRank": 18,
             "previousClanRank": 18,
-            "donations": 0,
-            "donationsReceived": 81,
+            "donations": 1,
+            "donationsReceived": 112,
             "builderBaseLeague": {
                 "id": 44000001,
                 "name": "Wood League IV"
@@ -673,7 +673,7 @@
             "builderBaseTrophies": 1758,
             "clanRank": 19,
             "previousClanRank": 19,
-            "donations": 111,
+            "donations": 183,
             "donationsReceived": 40,
             "playerHouse": {
                 "elements": [
@@ -705,7 +705,7 @@
             "name": "Prabowo",
             "role": "member",
             "townHallLevel": 9,
-            "expLevel": 33,
+            "expLevel": 34,
             "league": {
                 "id": 29000000,
                 "name": "Unranked",
@@ -723,7 +723,7 @@
                 }
             },
             "trophies": 0,
-            "builderBaseTrophies": 1322,
+            "builderBaseTrophies": 1326,
             "clanRank": 20,
             "previousClanRank": 20,
             "donations": 0,
@@ -779,8 +779,8 @@
             "builderBaseTrophies": 1804,
             "clanRank": 21,
             "previousClanRank": 21,
-            "donations": 31,
-            "donationsReceived": 0,
+            "donations": 97,
+            "donationsReceived": 72,
             "playerHouse": {
                 "elements": [
                     {
@@ -832,8 +832,8 @@
             "builderBaseTrophies": 40,
             "clanRank": 22,
             "previousClanRank": 22,
-            "donations": 40,
-            "donationsReceived": 31,
+            "donations": 70,
+            "donationsReceived": 92,
             "builderBaseLeague": {
                 "id": 44000000,
                 "name": "Wood League V"
