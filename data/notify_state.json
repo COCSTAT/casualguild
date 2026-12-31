@@ -30,5 +30,11 @@
             "#RYYQYGYRP",
             "#YQQ2V00PG"
         ]
+    },
+    "raid": {
+        "20261225T070000.000Z": {
+            "loot": 12680,
+            "state": "ended"
+        }
     }
 }
