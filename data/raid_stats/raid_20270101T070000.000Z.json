@@ -1,0 +1,50 @@
+{
+    "state": "ongoing",
+    "startTime": "20270101T070000.000Z",
+    "endTime": "20270104T070000.000Z",
+    "capitalTotalLoot": 0,
+    "raidsCompleted": 0,
+    "totalAttacks": 0,
+    "enemyDistrictsDestroyed": 0,
+    "offensiveReward": 0,
+    "defensiveReward": 0,
+    "members": [],
+    "attackLog": [
+        {
+            "defender": {
+                "tag": "#2RV8YYJ2Q",
+                "name": "BALL\u0130ST\u0130K",
+                "level": 3,
+                "badgeUrls": {
+                    "small": "https://api-assets.clashofclans.com/badges/70/x3eGC-mONm3KBxp3_frLCovpsY0KUxFoLUg4FDeppVw.png",
+                    "large": "https://api-assets.clashofclans.com/badges/512/x3eGC-mONm3KBxp3_frLCovpsY0KUxFoLUg4FDeppVw.png",
+                    "medium": "https://api-assets.clashofclans.com/badges/200/x3eGC-mONm3KBxp3_frLCovpsY0KUxFoLUg4FDeppVw.png"
+                }
+            },
+            "attackCount": 0,
+            "districtCount": 2,
+            "districtsDestroyed": 0,
+            "districts": [
+                {
+                    "id": 70000000,
+                    "name": "Capital Peak",
+                    "districtHallLevel": 2,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                },
+                {
+                    "id": 70000001,
+                    "name": "Barbarian Camp",
+                    "districtHallLevel": 1,
+                    "destructionPercent": 0,
+                    "stars": 0,
+                    "attackCount": 0,
+                    "totalLooted": 0
+                }
+            ]
+        }
+    ],
+    "defenseLog": []
+}
